@@ -1,4 +1,4 @@
-import { forwardRef, type ReactNode, useState } from "react";
+import { type ComponentRef, forwardRef, type ReactNode, useState } from "react";
 import { StyleSheet, TextInput, type TextInputProps, View, type ViewStyle } from "react-native";
 import { control, fonts, hairline, radius, space, useTheme } from "../theme";
 import { Text } from "./Text";
@@ -15,7 +15,7 @@ export interface FieldProps extends Omit<TextInputProps, "style"> {
   inputStyle?: TextInputProps["style"];
 }
 
-export const Field = forwardRef<TextInput, FieldProps>(function Field(
+export const Field = forwardRef<ComponentRef<typeof TextInput>, FieldProps>(function Field(
   { label, hint, error, prefix, suffix, mono, style, inputStyle, multiline, onFocus, onBlur, editable = true, ...rest },
   ref,
 ) {

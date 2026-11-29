@@ -13,7 +13,6 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   orientation: "portrait",
   icon: "./assets/icon.png",
   userInterfaceStyle: "automatic",
-  newArchEnabled: true,
   backgroundColor: "#ffffff",
   ios: {
     bundleIdentifier: "app.worn.ios",

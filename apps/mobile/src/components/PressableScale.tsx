@@ -1,5 +1,5 @@
-import { forwardRef } from "react";
-import { Pressable, type PressableProps, type View } from "react-native";
+import { type ComponentRef, forwardRef } from "react";
+import { Pressable, type PressableProps, type PressableStateCallbackType } from "react-native";
 import Animated, { useAnimatedStyle, useReducedMotion, useSharedValue, withSpring } from "react-native-reanimated";
 import { motion } from "../theme";
 import { haptics } from "./haptics";
@@ -13,7 +13,7 @@ export interface PressableScaleProps extends PressableProps {
 }
 
 /** A press that gives a little: scale and a light tap, both skipped with reduced motion where it matters. */
-export const PressableScale = forwardRef<View, PressableScaleProps>(function PressableScale(
+export const PressableScale = forwardRef<ComponentRef<typeof Pressable>, PressableScaleProps>(function PressableScale(
   { scaleTo = 0.98, haptic = true, onPressIn, onPressOut, onPress, style, disabled, ...rest },
   ref,
 ) {
@@ -37,7 +37,7 @@ export const PressableScale = forwardRef<View, PressableScaleProps>(function Pre
         if (haptic) haptics.tap();
         onPress?.(e);
       }}
-      style={(state) => [typeof style === "function" ? style(state) : style, animated]}
+      style={(state: PressableStateCallbackType) => [typeof style === "function" ? style(state) : style, animated]}
       {...rest}
     />
   );
