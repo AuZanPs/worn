@@ -1,0 +1,14 @@
+# Copy to .dev.vars for `wrangler dev`. Production values go in with `wrangler secret put`.
+APP_ENV=development
+
+# Exact value RevenueCat sends in the Authorization header of webhook calls.
+REVENUECAT_WEBHOOK_AUTH=REPLACE_WITH_WEBHOOK_SECRET
+
+# RevenueCat secret API key (sk_...), used to refresh a subscriber on demand.
+REVENUECAT_API_KEY=REPLACE_WITH_REVENUECAT_SECRET_KEY
+
+# Long random string mixed into login code and session token hashes. openssl rand -base64 48
+SESSION_PEPPER=REPLACE_WITH_RANDOM_PEPPER
+
+# Optional. Only needed if push security is enabled on the Expo project.
+EXPO_ACCESS_TOKEN=

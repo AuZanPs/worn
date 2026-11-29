@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Worn: a private wardrobe ledger for iPhone and Android</title>
+    <meta
+      name="description"
+      content="Worn is a private wardrobe ledger for iPhone and Android. Catalog your pieces, log what you wear, and see what every piece really costs per wear."
+    />
+    <link rel="canonical" href="https://worn.app/" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#111316" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Worn" />
+    <meta property="og:url" content="https://worn.app/" />
+    <meta property="og:title" content="Worn: know what you own. Wear it more." />
+    <meta
+      property="og:description"
+      content="A private wardrobe ledger for iPhone and Android. Catalog your pieces, log what you wear, see the real cost per wear."
+    />
+    <meta name="twitter:card" content="summary" />
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/libre-caslon-text.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css?v=1" />
+    <script src="/assets/site.js?v=1"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Worn",
+        "url": "https://worn.app/",
+        "description": "A private wardrobe ledger for iPhone and Android. Catalog your pieces, log what you wear, and see what every piece really costs per wear.",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "iOS, Android",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Worn Free",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "Up to 60 pieces, wear log, cost per wear and reminders."
+          },
+          {
+            "@type": "Offer",
+            "name": "Worn Pro, monthly",
+            "price": "3.99",
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "3.99",
+              "priceCurrency": "USD",
+              "billingDuration": "P1M"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Worn Pro, yearly",
+            "price": "24.99",
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "24.99",
+              "priceCurrency": "USD",
+              "billingDuration": "P1Y"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Worn Pro, lifetime",
+            "price": "49.99",
+            "priceCurrency": "USD"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="wordmark" href="/" aria-label="Worn, home">
+          <svg class="mark" viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              fill="currentColor"
+              fill-rule="evenodd"
+              d="M7.5 2.5h9l4.5 4.5v14.5H3V7l4.5-4.5Zm4.5 3.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6Z"
+            />
+          </svg>
+          <span>Worn</span>
+        </a>
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+          <a href="/#features">Features</a>
+          <a href="/#pricing">Pricing</a>
+          <a href="/#faq">FAQ</a>
+        </nav>
+        <a class="btn btn-pill" href="/#download">Get the app</a>
+        <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" hidden>
+          <svg class="open" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 8h16M4 16h16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+          <svg class="close" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Wardrobe ledger &middot; iPhone and Android</p>
+            <h1 class="display" id="hero-title">
+              <span class="line">Know what you own.</span>
+              <span class="line">Wear it more.</span>
+            </h1>
+            <p class="lead">
+              Worn is a private wardrobe ledger for iPhone and Android. Catalog your pieces, log what you wear, and see
+              what every piece really costs.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-ink" href="#download">
+                Get the app
+                <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <div class="stores">
+                <a class="store" href="#download">
+                  <span class="mono">Coming soon</span>
+                  <span class="store-name">App Store</span>
+                </a>
+                <a class="store" href="#download">
+                  <span class="mono">Coming soon</span>
+                  <span class="store-name">Google Play</span>
+                </a>
+              </div>
+            </div>
+            <ul class="hero-note mono" aria-label="At a glance">
+              <li>Free up to 60 pieces</li>
+              <li>No account needed</li>
+              <li>No ads</li>
+            </ul>
+          </div>
+
+          <div class="hero-visual">
+            <div class="phone" role="img" aria-label="The Worn closet screen: a grid of square photos of clothes, with three pieces marked as today's outfit.">
+              <div class="screen">
+                <div class="status">
+                  <span>9:41</span>
+                  <span class="island"></span>
+                  <span class="signal"><i></i><i></i><i></i><i></i><b></b></span>
+                </div>
+                <div class="app-bar">
+                  <span class="app-title">Closet</span>
+                  <span class="app-count mono">42 pieces</span>
+                </div>
+                <ul class="chips">
+                  <li aria-current="true">All</li>
+                  <li>Outerwear</li>
+                  <li>Tops</li>
+                  <li>Bottoms</li>
+                  <li>Shoes</li>
+                </ul>
+                <div class="today-strip mono"><span class="dot"></span>Today &middot; 3 pieces</div>
+                <ul class="closet-grid">
+                  <li class="tile c-char is-today">
+                    <svg viewBox="0 0 48 48"><path d="M16 6 9 10 6 40h7l1-15 1 17h18l1-17 1 15h7L39 10l-7-4-8 9-8-9Z" /></svg>
+                  </li>
+                  <li class="tile c-paper">
+                    <svg viewBox="0 0 48 48"><path d="M17 8 10 11 5 18l5 4 3-3v21h22V19l3 3 5-4-5-7-7-3c-2 3-4 4-7 4s-5-1-7-4Z" /></svg>
+                  </li>
+                  <li class="tile c-bone">
+                    <svg viewBox="0 0 48 48"><path d="M17 8 9 11 5 38l6 1 2-19v21h22V20l2 19 6-1-4-27-8-3c-2 3-4 4-7 4s-5-1-7-4Z" /></svg>
+                  </li>
+                  <li class="tile c-stone is-today">
+                    <svg viewBox="0 0 48 48"><path d="M15 6h18l2 36h-8l-3-26-3 26h-8l2-36Z" /></svg>
+                  </li>
+                  <li class="tile c-slate">
+                    <svg viewBox="0 0 48 48"><path d="M17 7 9 10 5 37l6 1 2-17v21h22V21l2 17 6-1-4-27-8-3-7 6-7-6Z" /></svg>
+                  </li>
+                  <li class="tile c-ash">
+                    <svg viewBox="0 0 48 48"><path d="M8 30c0-11 7-18 16-18s16 7 16 16l6 3-6 2H8v-3Z" /></svg>
+                  </li>
+                  <li class="tile c-char is-today">
+                    <svg viewBox="0 0 48 48"><path d="M14 6h12v22l14 3c3 1 4 3 4 6v4H14V6Z" /></svg>
+                  </li>
+                  <li class="tile c-bone">
+                    <svg viewBox="0 0 48 48"><path d="M14 6h20l1 36h-8l-3-24-3 24h-8l1-36Z" /></svg>
+                  </li>
+                  <li class="tile c-paper">
+                    <svg viewBox="0 0 48 48"><path d="M4 31c0-4 3-6 7-6l9-2 6-6c4 2 7 6 12 8 4 1 6 4 6 7v3H4v-4Z" /></svg>
+                  </li>
+                </ul>
+                <ul class="tabbar">
+                  <li aria-current="true">Closet</li>
+                  <li>Log</li>
+                  <li>Insights</li>
+                  <li>Settings</li>
+                </ul>
+              </div>
+            </div>
+
+            <figure class="hangtag" aria-label="Hang tag for a navy chore coat">
+              <span class="hangtag-edge" aria-hidden="true"></span>
+              <span class="hangtag-paper" aria-hidden="true"></span>
+              <svg class="hangtag-string" viewBox="0 0 120 90" aria-hidden="true">
+                <path d="M0 90C8 58 30 40 58 30S104 12 120 0" />
+              </svg>
+              <span class="hangtag-hole" aria-hidden="true"></span>
+              <div class="hangtag-body">
+                <div class="hangtag-meta"><span>N&deg; 017</span><span>Outerwear</span></div>
+                <p class="hangtag-name">Chore coat, navy moleskin</p>
+                <dl class="hangtag-rows">
+                  <div><dt>Paid</dt><dd>$120.00</dd></div>
+                  <div><dt>Worn</dt><dd>14&times;</dd></div>
+                  <div><dt>Cost/wear</dt><dd>$8.57</dd></div>
+                  <div><dt>Last</dt><dd>3 days ago</dd></div>
+                </dl>
+                <div class="wear-ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <p class="wear-drop">&minus;$0.66 on the last wear</p>
+              </div>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- How it works -->
+      <section class="section" id="how" aria-labelledby="how-title">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow">How it works</p>
+            <h2 class="title" id="how-title">Add it once. Log it daily. Read it whenever.</h2>
+          </div>
+          <ol class="steps">
+            <li class="step">
+              <span class="num">01</span>
+              <h3>Catalog what you own</h3>
+              <p>
+                Photograph a piece, then note the brand, the category and what you paid. A square photo and a few
+                fields. No barcode scanning, no shopping links.
+              </p>
+            </li>
+            <li class="step">
+              <span class="num">02</span>
+              <h3>Log what you wear</h3>
+              <p>
+                Each day, tick the pieces you put on. A quiet reminder at a time you choose, if you want one. Missed
+                days are fine; the ledger only counts what happened.
+              </p>
+            </li>
+            <li class="step">
+              <span class="num">03</span>
+              <h3>Read the ledger</h3>
+              <p>
+                Every wear lowers a piece's cost per wear. Anything untouched for 90 days turns up as dormant, so you
+                can wear it, lend it or let it go.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Features -->
+      <section class="section" id="features" aria-labelledby="features-title">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow">Features</p>
+            <h2 class="title" id="features-title">The arithmetic of a wardrobe.</h2>
+            <p class="lead">
+              Worn keeps a quiet record of every piece and every wear, then shows you the few figures that change how
+              you buy.
+            </p>
+          </div>
+
+          <div class="features">
+            <article class="feature is-wide">
+              <div class="feature-art" aria-hidden="true">
+                <div class="cpw">
+                  <div class="cpw-col is-then">
+                    <span class="eyebrow">Paid</span>
+                    <span class="figure">$120.00</span>
+                  </div>
+                  <span class="cpw-rule"></span>
+                  <div class="cpw-col is-now">
+                    <span class="eyebrow">Per wear today</span>
+                    <span class="figure">$8.57</span>
+                  </div>
+                </div>
+                <p class="cpw-caption mono"><span>14 wears</span><span class="wear-drop">&minus;$0.66 on the last one</span></p>
+              </div>
+              <h3>Cost per wear</h3>
+              <p>
+                What you paid, divided by the times you have worn it. Watch an expensive coat turn into a cheap one, one
+                wear at a time.
+              </p>
+            </article>
+
+            <article class="feature is-wide">
+              <div class="feature-art" aria-hidden="true">
+                <div class="activity"><i class="l1"></i><i></i><i class="l1"></i><i class="l1"></i><i></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i></i><i class="l3"></i><i class="l1"></i><i class="l2"></i><i></i><i class="l4"></i><i class="l3"></i><i class="l2"></i><i class="l1"></i><i class="l2"></i><i class="l1"></i><i class="l3"></i><i></i><i class="l1"></i><i></i><i class="l2"></i><i></i><i></i><i class="l2"></i><i></i><i></i><i class="l2"></i><i></i><i class="l3"></i><i class="l3"></i><i></i><i class="l1"></i><i class="l3"></i><i class="l3"></i><i></i><i></i><i class="l3"></i><i></i><i class="l1"></i><i></i><i class="l2"></i><i></i><i></i><i class="l2"></i><i class="l1"></i><i class="l1"></i><i class="l4"></i><i class="l1"></i><i></i><i></i><i></i><i class="l2"></i><i></i><i></i><i class="l1"></i><i></i><i></i><i class="l3"></i><i class="l3"></i><i class="l4"></i><i class="l3"></i><i class="l4"></i><i class="l1"></i><i></i><i class="l4"></i><i class="l4"></i><i class="l2"></i><i></i><i></i><i class="l1"></i><i></i><i class="l1"></i><i class="l3"></i><i class="l1"></i><i class="l1"></i><i class="l2"></i><i></i><i></i><i class="l1"></i><i></i><i class="l4"></i><i class="l2"></i><i class="l4"></i><i class="l2"></i><i class="l3"></i><i class="l1"></i><i class="l3"></i><i></i><i class="l4"></i><i></i><i class="l2"></i><i></i><i></i><i></i><i class="l3"></i><i class="l4"></i><i class="l2"></i><i class="l1"></i><i class="l1"></i><i class="l3"></i><i class="l4"></i><i class="l3"></i><i class="l2"></i><i class="l4"></i><i></i><i></i><i class="l4"></i><i class="l1"></i><i class="l4"></i><i class="l1"></i><i class="l3"></i><i></i><i class="l1"></i><i></i><i class="l3"></i><i class="l4"></i><i class="l3"></i><i class="l4"></i><i class="l4"></i><i class="l3"></i><i class="l4"></i><i class="l4"></i><i class="l4"></i></div>
+                <div class="activity-legend mono">
+                  <span class="scale">Less <i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i> More</span>
+                  <span class="streak">9-day streak</span>
+                </div>
+              </div>
+              <h3>Activity grid</h3>
+              <p>
+                Eighteen weeks of what you wore, a square a day. Streaks show up on their own, without being turned
+                into a game.
+              </p>
+            </article>
+
+            <article class="feature is-third">
+              <p class="eyebrow">90 days idle</p>
+              <h3>Dormant pieces</h3>
+              <p>Everything you have not worn in 90 days, listed beside what it cost. The honest start of a clear-out.</p>
+            </article>
+
+            <article class="feature is-third">
+              <p class="eyebrow">On the phone</p>
+              <h3>Offline first</h3>
+              <p>The closet lives in a database on your phone. It works with no signal and no account. Nothing waits on a server.</p>
+            </article>
+
+            <article class="feature is-third">
+              <p class="eyebrow">No profile</p>
+              <h3>Private by default</h3>
+              <p>No public page, no followers, no feed. Nothing leaves the phone unless you turn on sync.</p>
+            </article>
+
+            <article class="feature">
+              <p class="eyebrow">Any phone</p>
+              <h3>Sync and backup <span class="pro-tag">Pro</span></h3>
+              <p>
+                Sign in with an email address and your closet follows you to a new phone, photos included. If you lose
+                one, nothing is lost with it.
+              </p>
+            </article>
+
+            <article class="feature">
+              <p class="eyebrow">Plain text</p>
+              <h3>CSV export <span class="pro-tag">Pro</span></h3>
+              <p>
+                Your whole ledger, pieces, prices and every wear, as a plain CSV whenever you want it. Open it in
+                anything.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ledger, not a stylist -->
+      <section class="section" id="ledger" aria-labelledby="ledger-title">
+        <div class="wrap ledger-grid">
+          <div class="ledger-intro">
+            <p class="eyebrow">What it isn't</p>
+            <h2 class="title" id="ledger-title">A ledger, not a stylist.</h2>
+            <p class="lead">
+              Plenty of apps would like to sell you your next outfit. Worn would rather you wore the last one. It
+              records what you own and what you wear, and otherwise stays out of the way.
+            </p>
+          </div>
+          <table class="ledger-table">
+            <caption class="visually-hidden">What Worn does and does not do</caption>
+            <thead>
+              <tr>
+                <th scope="col" class="eyebrow">Topic</th>
+                <th scope="col" class="eyebrow">Worn</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Social feed</th>
+                <td><strong>None.</strong> Your closet is not content, and nobody else can see it.</td>
+              </tr>
+              <tr>
+                <th scope="row">Stylist upsell</th>
+                <td><strong>None.</strong> No AI stylist, no outfit suggestions, no shopping links or affiliate deals.</td>
+              </tr>
+              <tr>
+                <th scope="row">Ads and tracking</th>
+                <td><strong>None, on Free or Pro.</strong> No ad networks and no third-party analytics in the app.</td>
+              </tr>
+              <tr>
+                <th scope="row">Platforms</th>
+                <td><strong>iPhone and Android.</strong> The same features on both, and Pro sync between them.</td>
+              </tr>
+              <tr>
+                <th scope="row">Your data</th>
+                <td><strong>Yours to take or delete.</strong> Export the whole ledger as CSV with Pro, or delete everything from Settings at any time.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Pricing -->
+      <section class="section" id="pricing" aria-labelledby="pricing-title">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow">Pricing</p>
+            <h2 class="title" id="pricing-title">Free for a real closet. Pro for all of it.</h2>
+            <p class="lead">
+              Sixty pieces covers most wardrobes worth tracking. Pro removes the cap and adds sync, the full insights
+              and export.
+            </p>
+          </div>
+
+          <div class="plans">
+            <article class="plan" aria-labelledby="plan-free">
+              <div class="plan-head">
+                <h3 class="plan-name" id="plan-free">Free</h3>
+                <p class="plan-price"><span class="figure">$0</span><span class="muted">No time limit</span></p>
+              </div>
+              <ul class="checklist">
+                <li>
+                  <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7 13l7.5-8" /></svg>
+                  <span>Up to 60 pieces</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7 13l7.5-8" /></svg>
+                  <span>The daily wear log</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7 13l7.5-8" /></svg>
+                  <span>Cost per wear on every piece</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7 13l7.5-8" /></svg>
+                  <span>Reminders at a time you choose</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7 13l7.5-8" /></svg>
+                  <span>Everything stored on your phone, no account needed</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="plan is-pro" aria-labelledby="plan-pro">
+              <div class="plan-head">
+                <h3 class="plan-name" id="plan-pro">Pro</h3>
+                <p class="muted">Everything in Free, and:</p>
+              </div>
+              <ul class="checklist">
+                <li>
+                  <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7 13l7.5-8" /></svg>
+                  <span>Unlimited pieces</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7 13l7.5-8" /></svg>
+                  <span>Sync and backup across phones, photos included</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7 13l7.5-8" /></svg>
+                  <span>Full insights <span class="muted">cost per wear over time, dead stock, rotation by season</span></span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5 7 13l7.5-8" /></svg>
+                  <span>CSV export of the whole ledger</span>
+                </li>
+              </ul>
+              <dl class="price-rows">
+                <div>
+                  <dt>Monthly</dt>
+                  <dd>$3.99</dd>
+                  <dd class="note">Billed every month</dd>
+                </div>
+                <div>
+                  <dt>Yearly</dt>
+                  <dd>$24.99</dd>
+                  <dd class="note">About $2.08 a month, billed once a year</dd>
+                </div>
+                <div>
+                  <dt>Lifetime</dt>
+                  <dd>$49.99</dd>
+                  <dd class="note">One payment. Does not renew.</dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+
+          <div class="small-print">
+            <p>
+              Prices are in US dollars. The App Store and Google Play set local prices and taxes, so the amount shown in
+              the app may differ.
+            </p>
+            <p>
+              Monthly and yearly plans renew automatically until you cancel in your App Store or Google Play
+              subscription settings. Cancelling stops the next renewal; Pro stays on until the end of the period you
+              have paid for.
+            </p>
+            <p>
+              Lifetime is a single purchase that unlocks Pro for as long as Worn is offered. Refunds are handled by Apple
+              or Google under their own policies. The <a href="/terms/">Terms</a> have the details.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq" aria-labelledby="faq-title">
+        <div class="wrap faq-grid">
+          <div class="section-head">
+            <p class="eyebrow">FAQ</p>
+            <h2 class="title" id="faq-title">Questions, answered plainly.</h2>
+            <p class="muted">Something else? <a href="/support/">Support</a> has more, and a person reads every email.</p>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>Do I need an account?</summary>
+              <div class="answer">
+                <p>
+                  No. Worn works fully on your phone without one. An account, which needs only an email address, is
+                  required for Pro sync and backup.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>Where is my data stored?</summary>
+              <div class="answer">
+                <p>
+                  On your phone, in a local database. If you turn on sync with Pro, a copy of your closet and photos is
+                  stored on Cloudflare so it can reach your other phones. The <a href="/privacy/">Privacy Policy</a>
+                  lists exactly what is kept and where.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>What happens at 60 pieces on Free?</summary>
+              <div class="answer">
+                <p>
+                  Adding a sixty-first piece asks you to go Pro. The sixty you have keep working as before, wear log
+                  and cost per wear included.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>What if I stop paying for Pro?</summary>
+              <div class="answer">
+                <p>
+                  Your closet stays on your phone and keeps working. Sync stops and the Pro views lock until you
+                  subscribe again. Nothing on the phone is deleted.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>Does Worn suggest outfits or things to buy?</summary>
+              <div class="answer">
+                <p>
+                  No. There is no stylist, no shopping links and no affiliate deals. Worn records what you own and what
+                  you wear. What to do about it is up to you.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>Which currencies does it handle?</summary>
+              <div class="answer">
+                <p>
+                  Record each piece in the currency you paid. Totals are kept per currency rather than converted at a
+                  rate that would be wrong by next week.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>Can I move between iPhone and Android?</summary>
+              <div class="answer">
+                <p>
+                  Yes, with Pro sync. Sign in with the same email address on the new phone and your closet comes across.
+                  A subscription stays managed by the store you bought it from.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>How do I delete my data?</summary>
+              <div class="answer">
+                <p>
+                  Deleting the app removes everything stored on the phone. If you have an account, Settings, then
+                  Delete account, removes it and all synced data from our servers.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>When can I download it?</summary>
+              <div class="answer">
+                <p>
+                  Worn is in final testing on both platforms. Store links will appear on this page on launch day, and
+                  not before.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Download -->
+      <section class="section" id="download" aria-labelledby="download-title">
+        <div class="wrap">
+          <div class="download">
+            <p class="eyebrow">Download</p>
+            <h2 class="title" id="download-title">Wear what you already own.</h2>
+            <p class="lead">
+              Worn is in final testing for iPhone and Android. Store links go live here on launch day. If you would like
+              one email when that happens, and nothing after, write to us.
+            </p>
+            <div class="stores">
+              <div class="store is-soon">
+                <span class="mono">Coming soon</span>
+                <span class="store-name">App Store</span>
+              </div>
+              <div class="store is-soon">
+                <span class="mono">Coming soon</span>
+                <span class="store-name">Google Play</span>
+              </div>
+            </div>
+            <a class="btn btn-line" href="mailto:hello@worn.app?subject=Tell%20me%20when%20Worn%20launches">Email me at launch</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="wordmark" href="/">Worn</a>
+            <p>A private wardrobe ledger for iPhone and Android.</p>
+          </div>
+          <nav class="footer-links" aria-label="Footer">
+            <a href="/privacy/">Privacy</a>
+            <a href="/terms/">Terms</a>
+            <a href="/support/">Support</a>
+            <a href="mailto:hello@worn.app">hello@worn.app</a>
+          </nav>
+        </div>
+        <div class="footer-base mono">
+          <span>&copy; 2026 Worn</span>
+          <span>No ads. No feed. No stylist.</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "worn",
+  "private": true,
+  "packageManager": "pnpm@10.24.0",
+  "scripts": {
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "dev:api": "pnpm --filter @worn/api dev",
+    "dev:mobile": "pnpm --filter @worn/mobile start",
+    "dev:site": "pnpm --filter @worn/site dev"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
